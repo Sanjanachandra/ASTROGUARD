@@ -1,0 +1,6 @@
+# Arduino libraries used by ASTROGUARD
+SparkFun MAX3010x Sensor Library
+Adafruit MPU6050
+Adafruit Unified Sensor
+Adafruit SSD1306
+Adafruit GFX Library
